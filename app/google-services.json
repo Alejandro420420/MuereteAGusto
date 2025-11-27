@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "611125089742",
+    "project_id": "muereteagusto-e240f",
+    "storage_bucket": "muereteagusto-e240f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:611125089742:android:cbca5dd9814ea34cc7479f",
+        "android_client_info": {
+          "package_name": "com.example.muereteagusto"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCylN_uX2j0BJy2CnT89KEr2Gym_3XAiqQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
